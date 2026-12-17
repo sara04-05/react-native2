@@ -8,15 +8,12 @@ const Tab = createBottomTabNavigator();
 const BottomTabNavigator = () => {
     return(
         <Tab.Navigator
-            tabBarOptions={{
-                activeTintColor: 'white',
-                inactiveTintColor: 'lightgray',
-                style: {
-                    backgroundColor: '#FF6347',
-                },
-                labelStyle: {
-                    fontSize: 12,
-                }
+            screenOptions={{
+                headerShown: false,
+                tabBarActiveTintColor: 'white',
+                tabBarInactiveTintColor: 'lightgray',
+                tabBarStyle: { backgroundColor: '#FF6347' },
+                tabBarLabelStyle: { fontSize: 12 },
             }}
         >
             <Tab.Screen 
