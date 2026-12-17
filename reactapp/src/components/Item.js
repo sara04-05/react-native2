@@ -2,9 +2,15 @@ import React from 'react';
 import {View, Text, Image, StyleSheet} from 'react-native';
 import {colors} from '../data/icons';
 
+const images = {
+  'ipad.png': require('../../assets/products/ipad.png'),
+  'iphone.png': require('../../assets/products/iphone.png'),
+  'samsung.png': require('../../assets/products/samsung.png'),
+};
+
 const Item = ({item}) => (
   <View style={styles.container}>
-    <Image source={{uri: item.image}} style={styles.image} />
+    <Image source={images[item.image]} style={styles.image} />
     <View style={styles.info}>
       <Text style={styles.name}>{item.name}</Text>
       <Text style={styles.category}>{item.category}</Text>
